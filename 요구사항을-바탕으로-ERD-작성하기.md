@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h3>User</h3>
+<!--StartFragment--><h5>User</h3>
 <p>사용자 정보를 저장하는 테이블</p>
 
 필드 | 타입 | 설명
@@ -19,7 +19,7 @@ deletedAt | DateTime | 계정 삭제 시각
 
 <html>
 <body>
-<!--StartFragment--><h3>Address</h3>
+<!--StartFragment--><h5>Address</h3>
 
 필드 | 타입 | 설명
 -- | -- | --
@@ -32,7 +32,7 @@ updatedAt | DateTime | 주소 정보 수정 시각
 
 <html>
 <body>
-<!--StartFragment--><h3>Product</h3>
+<!--StartFragment--><h5>Product</h3>
 <p>상품 정보를 담는 테이블</p>
 
 필드 | 타입 | 설명
@@ -49,7 +49,7 @@ description | String | 상품 설명
 
 <html>
 <body>
-<!--StartFragment--><h3>Category</h3>
+<!--StartFragment--><h5>Category</h3>
 <p>상품의 카테고리를 담는 테이블</p>
 
 필드 | 타입 | 설명
@@ -63,7 +63,7 @@ parent_id | String(FK) | 부모 자식 카테고리 자기 참조 방식
 
 <html>
 <body>
-<!--StartFragment--><h3>Cart</h3>
+<!--StartFragment--><h5>Cart</h3>
 <p>장바구니 테이블</p>
 
 필드 | 타입 | 설명
@@ -76,7 +76,7 @@ parent_id | String(FK) | 부모 자식 카테고리 자기 참조 방식
 
 <html>
 <body>
-<!--StartFragment--><h3>CartItem</h3>
+<!--StartFragment--><h5>CartItem</h3>
 <p>장바구니에 담기는 상품들 정보 테이블</p>
 
 필드 | 타입 | 설명
@@ -88,7 +88,7 @@ price | int | 가격
 
 <html>
 <body>
-<!--StartFragment--><h3>Orders</h3>
+<!--StartFragment--><h5>Orders</h3>
 <p>주문 정보를 담는 테이블</p>
 
 필드 | 타입 | 설명
@@ -101,7 +101,7 @@ parent_id | String(FK) | 부모 자식 카테고리 자기 참조 방식
 
 <html>
 <body>
-<!--StartFragment--><h3>OrderItems</h3>
+<!--StartFragment--><h5>OrderItems</h3>
 <p>하나의 주문에 담기는 상품들 담는 테이블</p>
 
 필드 | 타입 | 설명
@@ -113,7 +113,7 @@ count | int | 개수
 
 <html>
 <body>
-<!--StartFragment--><h3>Delivery</h3>
+<!--StartFragment--><h5>Delivery</h3>
 <p>배달 정보 담기는 테이블</p>
 
 필드 | 타입 | 설명
