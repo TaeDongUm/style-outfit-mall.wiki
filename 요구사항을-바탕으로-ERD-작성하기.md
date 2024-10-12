@@ -1,6 +1,4 @@
 
-<html>
-<body>
 <p>User</p>
 <p>사용자 정보를 저장하는 테이블</p>
 
@@ -18,8 +16,7 @@ updatedAt | DateTime | 계정 정보 수정 시각
 lastLoginDate | DateTime | 마지막 로그인 시각
 deletedAt | DateTime | 계정 삭제 시각
 
-<html>
-<body>
+<br>
 <p>Addresss</p>
 <p>주소를 담는 테이블</p>
 
@@ -31,6 +28,7 @@ detailAddress | String | 상세 주소
 postCode | String | 우편 번호
 updatedAt | DateTime | 주소 정보 수정 시각
 
+<br>
 <p>Product</p>
 <p>상품 정보를 담는 테이블</p>
 
@@ -46,6 +44,7 @@ updatedAt | DateTime | 상품 정보 수정 시각
 soldAt | DateTime | 상품 판매 시각
 description | String | 상품 설명
 
+<br>
 <p>Category</p>
 <p>상품의 카테고리를 담는 테이블</p>
 
@@ -57,7 +56,7 @@ createdAt | DateTime | 카테고리 등록 시간
 updatedAt | DateTime | 카테고리 수정 시간
 parent_id | String(FK) | 부모 자식 카테고리 자기 참조 방식
 
-
+<br>
 <p>Cart</p>
 <p>장바구니 테이블</p>
 
@@ -68,6 +67,7 @@ name | String | 카테고리 이름
 createdAt | DateTime | 장바구니 등록 시간
 updatedAt | DateTime | 장바구니 수정 시간
 
+<br>
 <p>CartItem</p>
 <p>장바구니에 담기는 상품들 정보 테이블</p>
 
@@ -78,6 +78,7 @@ product_id | int(FK) | 상품 id
 quantity | int | 수량
 price | int | 가격
 
+<br>
 <p>Orders</p>
 <p>주문 정보를 담는 테이블</p>
 
@@ -88,6 +89,7 @@ orderItems | String | 주문상품들 이름
 createdAt | DateTime | 주문 시간
 canceledAt | DateTime | 주문 취소 시간
 
+<br>
 <p>OrderItems</p>
 <p>하나의 주문에 담기는 상품들 담는 테이블</p>
 
@@ -98,6 +100,7 @@ product_id | int(FK) | 상품 id
 orderPrice | int | 주문 가격
 count | int | 개수
 
+<br>
 <p>Delivery</p>
 <p>배달 정보 담기는 테이블</p>
 
